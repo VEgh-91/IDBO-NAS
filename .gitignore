@@ -1,0 +1,19 @@
+# 排除数据集文件夹 (包含 NATS-Bench 等大文件)
+data/
+
+# 排除运行输出的临时日志或庞大结果 (如果需要保留 output 里的特定小文件，可以后续单独加)
+output/
+
+# 排除 Python 运行时的缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 排除 IDE 自动生成的配置文件
+.vscode/
+.idea/
+
+# 排除操作系统生成的隐藏缓存文件
+.DS_Store
+Thumbs.db
