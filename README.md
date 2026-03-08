@@ -187,17 +187,7 @@ python statistical_test.py
 
 ---
 
-## 引用
 
-如使用本代码，请引用：
-
-```bibtex
-@inproceedings{idbo-nas-2025,
-  title     = {IDBO-NAS: Improved Dung Beetle Optimizer for Neural Architecture Search},
-  booktitle = {Proceedings of ICIC 2025},
-  year      = {2025}
-}
-```
 
 ---
 
